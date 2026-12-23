@@ -5,21 +5,21 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 22:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:08:19 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
-<title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-<link>https://openai.com/index/chatgpt-financial-services-updates</link>
-<guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
-<description>ChatGPT for Financial Services now runs on GPT-6.3 Astra and adds Company Screeners plus LSEG consensus estimates and Grata Intelligence private-company data, scoring 50.9% across 56 investment-banking tasks versus Claude Fable 5.2's 46.8%. (OpenAI News)</description>
+<title>An update on OpenAI’s approach to safety cases</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
+<description>An update on OpenAI’s approach to safety cases (OpenAI News)</description>
 <category>Official update</category>
-<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 22:40:46 +0000</pubDate>
 </item>
 <item>
 <title>Secret scanning adds a detector for Confluent</title>
 <link>https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</guid>
-<description>GitHub's secret scanning now includes a Confluent detector that is on by default in push protection, so commits containing a Confluent secret are automatically blocked, with the feature free for public repositories. (GitHub Changelog)</description>
+<description>Secret scanning adds a detector for Confluent (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Tue, 22 Dec 2026 17:07:53 +0000</pubDate>
 </item>
@@ -27,7 +27,7 @@
 <title>What if your data analytics agent can learn in between requests?</title>
 <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream</link>
 <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream</guid>
-<description>A data analytics agent that learns between requests is framed by GitHub as a first step toward a self-improving analytics agent. (GitHub AI &amp; ML)</description>
+<description>What if your data analytics agent can learn in between requests? (GitHub AI &amp; ML)</description>
 <category>Official update</category>
 <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
 </item>
@@ -35,137 +35,137 @@
 <title>Bringing real-time security oversight to AI agents</title>
 <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</link>
 <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</guid>
-<description>Google DeepMind's built-in security oversight agent combines AI reasoning, code-based rules and Google security tools, having protected tens of millions of internal developer actions and beginning early deployment in Google Antigravity Auto mode. (Google DeepMind)</description>
+<description>Bringing real-time security oversight to AI agents (Google DeepMind)</description>
 <category>Official update</category>
 <pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
+</item>
+<item>
+<title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+<link>https://openai.com/index/chatgpt-financial-services-updates</link>
+<guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
+<description>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Public monitoring adds alerts for generic patterns</title>
 <link>https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</guid>
-<description>GitHub’s Public monitoring now flags generic secret patterns including private keys and database connection strings, not just provider-specific ones, so enterprises may see more alerts even without a new leak. (GitHub Changelog)</description>
+<description>Public monitoring adds alerts for generic patterns (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Tue, 22 Dec 2026 17:03:34 +0000</pubDate>
 </item>
 <item>
-<title>An update on OpenAI’s approach to safety cases</title>
-<link>https://openai.com/index/openai-safety-cases-update</link>
-<guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
-<description>OpenAI now requires every research task involving inference to have an approved safety case before it runs, with its Control Room automatically enforcing checks on alignment, containment and monitoring to decide whether training starts or pauses. (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot</guid>
-<description>Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 are now generally available in GitHub Copilot, with Opus 5.6 built for agentic coding and requiring data retention by default unless enterprises request ZDR. (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
-</item>
-<item>
-<title>AI Is Helping Hackers Double Their Attacks — ECB Urges Public to Keep Cash on Hand in Case of Outages</title>
-<link>https://www.aibase.com/news/33045</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33045</guid>
-<description>ECB Supervisory Board member Anneli Tuominen says cyberattacks on European financial institutions doubled this year, with large banks reporting 90 incidents—three times 2025—and flags Anthropic's Claude Mythos as a hacker tool while advising emergency cash at home. (AIbase)</description>
+<title>AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税</title>
+<link>https://www.aibase.com/news/33060</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33060</guid>
+<description>AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 22 Dec 2026 12:42:09 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
 </item>
 <item>
-<title>Opening an OpenAI Office in Canada</title>
-<link>https://openai.com/index/opening-an-openai-office-in-canada</link>
-<guid isPermaLink="true">https://openai.com/index/opening-an-openai-office-in-canada</guid>
-<description>OpenAI is opening a Toronto office and hiring locally, and Canada now ranks among its top 10 API developer markets, with Loblaw using its models for a Robin assistant that helps store managers spot products stranded in backrooms. (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Who pays the tax when AI takes jobs? UK weighs a Token tax, with nearly half of the public in favor</title>
-<link>https://www.aibase.com/news/33049</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33049</guid>
-<description>A December 22 IPPR report warns AI-driven job losses and profit outflows could cost the UK up to £110 billion a year in tax by 2036–37, as Ben Ansell proposes taxing AI tokens and nearly half of Britons support it. (AIbase)</description>
+<title>Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费</title>
+<link>https://www.aibase.com/news/33062</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33062</guid>
+<description>Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 22 Dec 2026 12:42:09 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
 </item>
 <item>
-<title>Email notification fixes on github.com</title>
-<link>https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com</guid>
-<description>GitHub has fixed several issues affecting notification emails on github.com, including updated email headers and the Pull Request pushes email setting, per a December 21, 2026 announcement that takes about one minute to read. (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 22:29:48 +0000</pubDate>
-</item>
-<item>
-<title>Gamehaus discloses Anamana operating data: over 240 AI short dramas distributed, November revenue tops $1.8 million</title>
-<link>https://www.aibase.com/news/33046</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33046</guid>
-<description>Gamehaus’s Anamana has released more than 240 AI short dramas and topped $1.8 million in November revenue, with monthly completed viewing time up 16-fold from July to 50.8 million minutes. (AIbase)</description>
+<title>ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单</title>
+<link>https://www.aibase.com/news/33071</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33071</guid>
+<description>ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 22 Dec 2026 12:42:09 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
 </item>
 <item>
-<title>Back on top: Kunlun Wanwei's Mureka V9.6 reclaims No. 1 in AI music vocals</title>
-<link>https://www.aibase.com/news/33047</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33047</guid>
-<description>Kunlun Tech's Mureka V9.6, released December 22, retakes No. 1 on Artificial Analysis's Vocal Songs leaderboard and places second in Instrumental, with rap and classical symphonic vocals gaining over 130 Elo from V9.5. (AIbase)</description>
+<title>Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级</title>
+<link>https://www.aibase.com/news/33070</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33070</guid>
+<description>Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 22 Dec 2026 12:42:09 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
 </item>
 <item>
-<title>郑钦文投资具身智能赛道 中科第五纪连融两轮</title>
-<link>https://www.aibase.com/news/33050</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33050</guid>
-<description>Zhongke Fifth Era closed consecutive A3 and Pre-B rounds led by CICC Capital and UBTech, with the Tsinghua Sun Fuchun/CAS automation-founded embodied-AI firm drawing Zheng Qinwen family office’s first early investment in April. (AIbase)</description>
+<title>Kimi 给全体会员重置周额度，百万上下文模型敞开用</title>
+<link>https://www.aibase.com/news/33068</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33068</guid>
+<description>Kimi 给全体会员重置周额度，百万上下文模型敞开用 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 22 Dec 2026 12:42:09 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
 </item>
 <item>
 <title>Claude 3D Builds — Describe an object and get a 3D model you can print</title>
 <link>https://www.producthunt.com/products/claude</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
-<description>Claude 3D Builds is billed as turning a text description into a printable 3D model, but the page actually returns 403 Forbidden and a security-check screen, leaving the content inaccessible. (Product Hunt)</description>
+<description>Describe an object and get a 3D model you can print (Product Hunt)</description>
 <category>Multi-source buzz</category>
-<pubDate>Tue, 22 Dec 2026 15:37:15 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:01:58 +0000</pubDate>
 </item>
 <item>
-<title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-<link>https://simonwillison.net/2026/Dec/21/claude-5-6</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/claude-5-6</guid>
-<description>Anthropic's Claude Sonnet 5.6 and Opus 5.6 ship at unchanged prices with a 2x usage limit and free reset, while the company bans LLM pretraining research and MITNC-1.0 circulates across 11,000 repositories. (Simon Willison)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 22 Dec 2026 02:39:42 +0000</pubDate>
-</item>
-<item>
-<title>AI sets up your dinner plans! Meta launches Muse Network to connect friends' assistants</title>
-<link>https://www.aibase.com/news/33042</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33042</guid>
-<description>Meta's Muse Network, launched Dec 21, lets a user's Muse assistant talk directly with friends' assistants and lock in dinner around each person's schedule, with chats in an encrypted sandbox and WhatsApp support coming. (AIbase)</description>
+<title>WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争</title>
+<link>https://www.aibase.com/news/33073</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33073</guid>
+<description>WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 22 Dec 2026 07:36:36 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
 </item>
 <item>
-<title>AI is worse for the climate than previously known</title>
+<title>从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage</title>
+<link>https://www.aibase.com/news/33065</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33065</guid>
+<description>从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
+</item>
+<item>
+<title>对 Anthropic 智能体控制与监控系统的独立评估</title>
+<link>https://metr.org/blog/2026-12-22-anthropic-control-assessment</link>
+<guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-control-assessment</guid>
+<description>对 Anthropic 智能体控制与监控系统的独立评估 (metr.org)</description>
+<category>Multi-source buzz</category>
+<pubDate>Wed, 23 Dec 2026 08:47:40 +0000</pubDate>
+</item>
+<item>
+<title>AI对气候的影响比此前所知的更糟</title>
 <link>https://skepticalscience.com/ai-worse-for-climate.html</link>
 <guid isPermaLink="true">https://skepticalscience.com/ai-worse-for-climate.html</guid>
-<description>A Nature Climate Change paper finds AI could raise global climate pollution 11% over 15 years without policy action, while 59 planned US data centers with off-grid gas could push US power-sector emissions up over 10%.</description>
+<description>AI对气候的影响比此前所知的更糟 (skepticalscience.com)</description>
 <category>Multi-source buzz</category>
-<pubDate>Tue, 22 Dec 2026 21:02:33 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 22:08:01 +0000</pubDate>
 </item>
 <item>
 <title>Tinct AI — Same ads, more conversions. Tinct builds the pages.</title>
 <link>https://www.producthunt.com/products/tinct-ai</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/tinct-ai</guid>
-<description>Tinct AI's "same ads, more conversions" landing-page pitch appears only in the headline, because the page returns a 403 Forbidden error and a CAPTCHA security check with no readable content. (Product Hunt)</description>
+<description>Same ads, more conversions. Tinct builds the pages. (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Tue, 22 Dec 2026 22:02:19 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 10:11:09 +0000</pubDate>
 </item>
 <item>
-<title>Rattle, Anthropic's new language: 70% from open source, under 6% new code?</title>
-<link>https://www.garygitton.com/notes/rattle-lineage-audit</link>
-<guid isPermaLink="true">https://www.garygitton.com/notes/rattle-lineage-audit</guid>
-<description>An audit of Anthropic's 13.28M-line Rattle repository finds 70.3% is translated or re-implemented open source and specs, 29.7% new proofs and tests, with just 0.003% literal overlap. (www.garygitton.com)</description>
+<title>微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件</title>
+<link>https://www.aibase.com/news/33069</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33069</guid>
+<description>微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
+</item>
+<item>
+<title>我不同意由人工智能公司统治</title>
+<link>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations</link>
+<guid isPermaLink="true">https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations</guid>
+<description>我不同意由人工智能公司统治 (humanparadox.org)</description>
 <category>Multi-source buzz</category>
-<pubDate>Tue, 22 Dec 2026 18:55:44 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 22:39:37 +0000</pubDate>
+</item>
+<item>
+<title>Google让Gemini重回前沿</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</guid>
+<description>Google让Gemini重回前沿 (blog.google)</description>
+<category>Multi-source buzz</category>
+<pubDate>Tue, 22 Dec 2026 22:23:46 +0000</pubDate>
 </item>
 </channel>
 </rss>
