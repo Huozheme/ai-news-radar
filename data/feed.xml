@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 12:15:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:56:53 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>Secret scanning adds CrowdStrike and GoDaddy detectors</title>
+<link>https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 23 Dec 2026 18:35:45 +0000</pubDate>
+</item>
 <item>
 <title>Codex CLI 0.180.0</title>
 <link>https://developers.openai.com/codex/changelog</link>
@@ -16,44 +24,12 @@
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>新版金融服务专用 ChatGPT 借助 GPT-6.3 Astra 变得更智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-<link>https://openai.com/index/chatgpt-financial-services-updates</link>
-<guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
+<title>Animating worlds</title>
+<link>https://openai.com/index/animating-worlds</link>
+<guid isPermaLink="true">https://openai.com/index/animating-worlds</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Secret scanning 新增针对 Confluent 的检测器 / Secret scanning adds a detector for Confluent</title>
-<link>https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 17:07:53 +0000</pubDate>
-</item>
-<item>
-<title>如果你的数据分析 Agent 能在请求间隙学习，会怎样？ / What if your data analytics agent can learn in between requests?</title>
-<link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream</link>
-<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream</guid>
-<description>GitHub AI &amp; ML</description>
-<category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
-</item>
-<item>
-<title>为 AI Agent 带来实时安全监管 / Bringing real-time security oversight to AI agents</title>
-<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</link>
-<guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</guid>
-<description>Google DeepMind</description>
-<category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
-</item>
-<item>
-<title>公共监控新增通用模式告警 / Public monitoring adds alerts for generic patterns</title>
-<link>https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 22 Dec 2026 17:03:34 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税</title>
@@ -96,12 +72,12 @@
 <pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
 </item>
 <item>
-<title>Claude 3D Builds — 描述一个物体，就能得到可直接打印的 3D 模型 / Claude 3D Builds — Describe an object and get a 3D model you can print</title>
-<link>https://www.producthunt.com/products/claude</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
-<description>Describe an object and get a 3D model you can print（Product Hunt）</description>
-<category>多源热议</category>
-<pubDate>Wed, 23 Dec 2026 12:08:41 +0000</pubDate>
+<title>GPT-Ada——OpenAI 面向芯片、代码和机器人的新前沿模型 / GPT-Ada — OpenAI's new frontier model for chips, code and robots</title>
+<link>https://www.producthunt.com/products/openai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
+<description>OpenAI's new frontier model for chips, code and robots（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Wed, 23 Dec 2026 19:17:25 +0000</pubDate>
 </item>
 <item>
 <title>WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争</title>
@@ -112,12 +88,36 @@
 <pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
 </item>
 <item>
+<title>Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向</title>
+<link>https://www.adriankrebs.ch/hn-lab-sentiment</link>
+<guid isPermaLink="true">https://www.adriankrebs.ch/hn-lab-sentiment</guid>
+<description>www.adriankrebs.ch</description>
+<category>多源热议</category>
+<pubDate>Wed, 23 Dec 2026 19:43:36 +0000</pubDate>
+</item>
+<item>
+<title>Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things</title>
+<link>https://www.producthunt.com/products/things</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/things</guid>
+<description>Let your AI assistant organize your to-dos in Things（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Wed, 23 Dec 2026 19:50:31 +0000</pubDate>
+</item>
+<item>
 <title>从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage</title>
 <link>https://www.aibase.com/news/33065</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33065</guid>
 <description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
+</item>
+<item>
+<title>Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE</title>
+<link>https://github.com/erfanzar/inferrex</link>
+<guid isPermaLink="true">https://github.com/erfanzar/inferrex</guid>
+<description>github.com</description>
+<category>多源热议</category>
+<pubDate>Wed, 23 Dec 2026 15:59:42 +0000</pubDate>
 </item>
 <item>
 <title>AI对气候的影响比此前所知的更糟</title>
@@ -128,6 +128,14 @@
 <pubDate>Tue, 22 Dec 2026 22:08:01 +0000</pubDate>
 </item>
 <item>
+<title>Is the booming of 2nd hand GPU market a sign that AI demand is stalling?</title>
+<link>https://gpumart.com/listings</link>
+<guid isPermaLink="true">https://gpumart.com/listings</guid>
+<description>Hacker News</description>
+<category>值得关注</category>
+<pubDate>Wed, 23 Dec 2026 19:34:22 +0000</pubDate>
+</item>
+<item>
 <title>对 Anthropic 智能体控制与监控系统的独立评估</title>
 <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment</link>
 <guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-control-assessment</guid>
@@ -136,36 +144,28 @@
 <pubDate>Wed, 23 Dec 2026 08:47:40 +0000</pubDate>
 </item>
 <item>
-<title>Tinct AI——同样的广告，更高的转化。Tinct 负责搭建页面。 / Tinct AI — Same ads, more conversions. Tinct builds the pages.</title>
-<link>https://www.producthunt.com/products/tinct-ai</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/tinct-ai</guid>
-<description>Same ads, more conversions. Tinct builds the pages.（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Wed, 23 Dec 2026 10:11:09 +0000</pubDate>
-</item>
-<item>
-<title>微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件</title>
-<link>https://www.aibase.com/news/33069</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33069</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Wed, 23 Dec 2026 10:08:19 +0000</pubDate>
-</item>
-<item>
-<title>Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？</title>
-<link>https://news.ycombinator.com/item?id=51020354</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51020354</guid>
+<title>Anthropic 不需要你永远陪伴</title>
+<link>https://news.ycombinator.com/item?id=51025030</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51025030</guid>
 <description>news.ycombinator.com</description>
 <category>值得关注</category>
-<pubDate>Wed, 23 Dec 2026 11:27:46 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 18:39:36 +0000</pubDate>
 </item>
 <item>
-<title>我不同意由人工智能公司统治</title>
-<link>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations</link>
-<guid isPermaLink="true">https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations</guid>
-<description>humanparadox.org</description>
-<category>多源热议</category>
-<pubDate>Tue, 22 Dec 2026 22:39:37 +0000</pubDate>
+<title>GLM-5.4 权重已发布</title>
+<link>https://huggingface.co/zai-org/GLM-5.4</link>
+<guid isPermaLink="true">https://huggingface.co/zai-org/GLM-5.4</guid>
+<description>huggingface.co</description>
+<category>值得关注</category>
+<pubDate>Wed, 23 Dec 2026 15:59:42 +0000</pubDate>
+</item>
+<item>
+<title>大规模 AI 恐慌即将来临</title>
+<link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming</link>
+<guid isPermaLink="true">https://www.fortressofdoors.com/the-great-ai-freakout-is-coming</guid>
+<description>www.fortressofdoors.com</description>
+<category>值得关注</category>
+<pubDate>Wed, 23 Dec 2026 15:59:42 +0000</pubDate>
 </item>
 </channel>
 </rss>
