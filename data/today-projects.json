@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T14:14:58.170466Z",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-28T19:08:59.435234Z",
+  "date": "2026-12-29",
   "total_items": 4,
   "items": [
     {
@@ -15,7 +15,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-28T14:11:13.244428Z"
+      "observed_at": "2026-12-28T19:05:20.329018Z"
     },
     {
       "id": "project_fee4945e384c",
@@ -27,9 +27,9 @@
       "recommend_reason_zh": "体验它主打的「From neural nets to production AI in 542 free lessons」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"From neural nets to production AI in 542 free lessons\") and see whether it solves a problem you have right now.",
       "published_at": "2026-12-18T12:41:32Z",
-      "updated_at": "2026-12-28T14:13:45Z",
+      "updated_at": "2026-12-28T19:07:02Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-28T14:14:46.915146Z"
+      "observed_at": "2026-12-28T19:08:49.420280Z"
     },
     {
       "id": "project_9490666391e9",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-28T14:11:13.244428Z"
+      "observed_at": "2026-12-28T19:05:20.329018Z"
     },
     {
-      "id": "project_799d7395d3f7",
-      "project_name": "Claude Cross-Project Messaging",
-      "url": "https://www.producthunt.com/products/claude",
-      "summary": "Let your Claude projects talk to each other",
+      "id": "project_27923cecef19",
+      "project_name": "NotClass",
+      "url": "https://www.producthunt.com/products/notclass",
+      "summary": "A whiteboard with an AI teacher that won’t think for you",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Let your Claude projects talk to each other」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Let your Claude projects talk to each other\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-27T18:41:48Z",
-      "updated_at": "2026-12-28T14:13:24Z",
+      "recommend_reason_zh": "体验它主打的「A whiteboard with an AI teacher that won’t think for you」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"A whiteboard with an AI teacher that won’t think for you\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-18T14:19:03Z",
+      "updated_at": "2026-12-28T19:03:41Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-28T14:14:46.915146Z"
+      "observed_at": "2026-12-28T19:08:49.420280Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 169,
+      "duration_ms": 1023,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 46,
-      "duration_ms": 122,
+      "duration_ms": 159,
       "error": null
     }
   ]
